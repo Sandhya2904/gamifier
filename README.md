@@ -1,1 +1,1 @@
-Gamifier is a web application developed using Golang (Go) for backend logic, along with HTML, CSS, and JavaScript for the frontend. The project implements gamification concepts to enhance user engagement and demonstrates full-stack development using Go and modern web technologies.
+Gamifier is a full-stack web application developed using Golang (Go) for the backend and React for the frontend. The project applies gamification concepts to improve user engagement and demonstrates modern web development using RESTful APIs and component-based UI design.
